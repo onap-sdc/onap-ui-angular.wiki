@@ -2,9 +2,9 @@
 To add a new component to this project, and to its showcase powered by [storybook](https://github.com/storybooks/storybook), follow the following simple guidelines. Throughout this guide, we will pretend to be adding a new component called *myComponent*.
 
 Note: the project is build of 3 different projects:
-1. onap-ui-common - contains HTML and SCSS files for all components
-2. onap-ui-angular - contains Angular components according to the HTML defined in onap-ui-common
-3. onap-ui-react - contains React components according to the HTML defined in onap-ui-common
+1. **onap-ui-common** - contains HTML and SCSS files for all components
+2. **onap-ui-angular** - contains Angular components according to the HTML defined in onap-ui-common
+3. **onap-ui-react** - contains React components according to the HTML defined in onap-ui-common
 
 
 ## 1. Create a new feature branch
@@ -34,7 +34,7 @@ Keep the names according to the rule: **MyComponent.component.ts**, and implemen
 
 Note: due to issues compiling the HTML files, all HTML files as extension of .ts
 
-* Create component typescript file
+**Create component typescript file**
 ```js
 // src/angular/MyComponent/my-component.component.ts
 
@@ -59,7 +59,7 @@ export class MyComponent {
 }
 ```
 
-* Create component HTML file
+**Create component HTML file**
 ```js
 // src/angular/MyComponent/my-component.component.html.ts
 export const template = `
@@ -67,7 +67,7 @@ export const template = `
 `;
 ```
 
-* Create component module file
+**Create component module file**
 ```js
 // src/angular/MyComponent/my-component.module.ts
 import { NgModule } from "@angular/core";
@@ -81,7 +81,7 @@ import { MyComponent } from "./my-component.component";
 export class MyComponentModule {}
 ```
 
-* Export the component in src\angular\components.ts file
+**Export the component in src\angular\components.ts file**
 
 ```js
 // src/angular/components.ts
