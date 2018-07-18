@@ -2,10 +2,9 @@
 To add a new component to this project, and to its showcase powered by [storybook](https://github.com/storybooks/storybook), follow the following simple guidelines. Throughout this guide, we will pretend to be adding a new component called *myComponent*.
 
 Note: the project is build of 3 different projects:
-1. **onap-ui-common** - contains HTML and SCSS files for all components
-2. **onap-ui-angular** - contains Angular components according to the HTML defined in onap-ui-common
-3. **onap-ui-react** - contains React components according to the HTML defined in onap-ui-common
-
+1. [onap-ui-common](https://github.com/onap-sdc/onap-ui-common) - contains HTML and SCSS files for all components
+2. [onap-ui-angular](https://github.com/onap-sdc/onap-ui-angular) - contains Angular components according to the HTML defined in onap-ui-common
+3. [onap-ui-react](https://github.com/onap-sdc/onap-ui-react) - contains React components according to the HTML defined in onap-ui-common
 
 ## 1. Create a new feature branch
 In your forked repository, after making sure your `master` branch is synced with original repository's `master`, create a new branch named feature/myComponent.
