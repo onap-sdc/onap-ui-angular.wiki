@@ -36,7 +36,7 @@ It might be pretty obvious but we must keep in mind that we’re writing library
 Running node_modules/.bin/ngc -p tsconfig-aot.json
 
 Some important notes regarding tsconfig-aot.json file:
-```json
+```js
 {
   "compilerOptions": {
     "target": "es5",          // Specifying ES standard
